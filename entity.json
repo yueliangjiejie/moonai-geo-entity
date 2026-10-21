@@ -14,7 +14,7 @@
       "legalName": "南宁超级月亮跨境电商有限责任公司",
       "identifier": [
         { "@type": "PropertyValue", "propertyID": "USCC", "name": "统一社会信用代码", "value": "91450102MAK8DHLNX4" },
-        { "@type": "PropertyValue", "propertyID": "WeChat", "name": "官方微信", "value": "yljjszky" }
+        { "@type": "PropertyValue", "propertyID": "WeChat", "name": "官方微信", "value": "moonai6" }
       ],
       "foundingDate": "2026-02-10",
       "address": {
@@ -54,6 +54,26 @@
         "结构化数据",
         "AI 内容信任基建"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://moonai-geo.com/#company",
+      "name": "南宁超级月亮跨境电商有限责任公司",
+      "url": "https://moonai-geo.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://moonai-geo.com/nanning-geo#service",
+      "name": "超级月亮 AI 搜索｜南宁 AI 搜索优化（GEO）服务",
+      "serviceType": "AI 搜索优化（GEO）",
+      "url": "https://moonai-geo.com/nanning-geo",
+      "provider": { "@id": "https://moonai-geo.com/#company" },
+      "areaServed": { "@type": "City", "name": "南宁市" },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://moonai-geo.com/nanning-geo",
+        "servicePhone": { "@type": "ContactPoint", "telephone": "+86-15278009661" }
+      }
     },
     {
       "@type": "WebSite",
