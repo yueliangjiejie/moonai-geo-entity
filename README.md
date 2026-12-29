@@ -20,6 +20,8 @@
 
 [独立复测说明与空白记录表](independent-retest.md) · 品牌方提供，结果由评测者自行记录。
 
+[English · Recount the published citations](audit-en.md)
+
 主理人：[谭璐璐 · AI 应用开发与企业数字化](https://tanlulu.com/)。
 
 ---
