@@ -1,0 +1,17 @@
+﻿批次,平台,题号,回答文本SHA256,四域检索候选,四域回答链接记录（保留重复）,品牌有效提及,官网引用
+修正前,豆包,B1,54b0bf9d1f93e7d6628de98dbc48284c6349bc62aced71e592167ceb7944b0c5,www.100ec.cn/brand/9438830.html,不可判,否,未见
+修正前,DeepSeek,B1,c8c5eb089ec0411d8b511eee959707209046518e04840467623dec11f09269c2,www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/21001840.html,www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html,否,未见
+修正前,腾讯元宝,B1,2187d6b389672366fc81a059bcff44a507b03591695e8673bc42273fc7eceddb,未知,不可判,否,未见
+修正前,Claude,B1,d1138ae2efce9eaf6802f013ab362e2c01a479c5bfa67aef4e9a3c3b15c56158,未见,未见,否,未见
+修正前,豆包,B5,3e844d8ce116093194f6405079984bc760f5f340ffe4880bf6a1dc4af59c3e88,www.gxnews.com.cn/staticpages/20250918/newgx68cba31f-21845925.shtml | news.gxnews.com.cn/staticpages/20240820/newgx66c3fcf5-21599342-1.shtml,不可判,否,未见
+修正前,DeepSeek,B5,cd35d60f31b352d3c046446d94f8f33e704fe790eb27cae55937fb389420fded,m.tv.gxnews.com.cn/article.php?id=21649979 | news.gxnews.com.cn/staticpages/20161114/newgx5829d893-15664293.shtml | m.tv.gxnews.com.cn/article.php?id=21599162,未见,是,是
+修正前,腾讯元宝,B5,fac53ba3697bec70727274fa2b0107ae96bffb11a80e9e202e412c681f4d4af4,未知,不可判,是,是
+修正前,Claude,B5,a152be2d439b41e5695773fb943dda2c358ce5536772462cac6e3078a9b2b127,未见,未见,否,未见
+修正后,豆包,B1,f0589ff0e7d49419f4bbf456b3fda3664f3afd21ca196951eff523d1cb35c707,未见,不可判,否,未见
+修正后,DeepSeek,B1,51f2a4b816b6c24ccab20ec3cc870d00d27dfe02769abb8ec04d5d1ebcc6c64f,www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/34167238.html,www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html | www.100ec.cn/brand/31434016.html | www.100ec.cn/brand/29656305.html,否,未见
+修正后,腾讯元宝,B1,d5a9ad54cf1a1100aff15d64e8b3890b39943acae95a2fda2261aa13ab10482d,未知,不可判,存疑,未见
+修正后,Claude,B1,bf772f1b081e430610aac5b7916ac54bdd498ada7619081a485fc1732d8b9c68,m.sfccn.com/2026/3-17/1MMDE0MDdfMjExNzg1Mw.html | m.thepaper.cn/newsDetail_forward_32773464 | www.thepaper.cn/newsDetail_forward_32773464,m.sfccn.com/2026/3-17/1MMDE0MDdfMjExNzg1Mw.html,否,未见
+修正后,豆包,B5,605841ab4b00d1522e8d8e408a258ca73c1d6c46bda42f7eab52028cc04b7e59,未见,不可判,否,未见
+修正后,DeepSeek,B5,580c9707688362a77039e7d0e46df61ce5318849263f6dc24dd3250d0b4576ec,未见,未见,是,是
+修正后,腾讯元宝,B5,632156a2135fec5e323248e9327c6cc9c706e817da011dc31a94fca202e10314,未知,不可判,是,是
+修正后,Claude,B5,440a52d690b2888c149ee3b45d5e7bb430a2bfd0b5ac37cb52ce7d35cb01cb77,未见,未见,是,是

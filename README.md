@@ -20,6 +20,8 @@
 
 [独立复测说明与空白记录表](independent-retest.md) · 品牌方提供，结果由评测者自行记录。
 
+[如何核对 AI 回答里的重复链接](source-check.md) · 四平台 16 条历史记录，附去重表。
+
 [English · Recount the published citations](audit-en.md)
 
 主理人：[谭璐璐 · AI 应用开发与企业数字化](https://tanlulu.com/)。
