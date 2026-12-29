@@ -18,6 +18,8 @@
 
 [南宁服务商验收清单与四平台联网记录](nanning-verification.md) · 品牌自测，区分自然推荐、官网引用和点名预约。
 
+[独立复测说明与空白记录表](independent-retest.md) · 品牌方提供，结果由评测者自行记录。
+
 主理人：[谭璐璐 · AI 应用开发与企业数字化](https://tanlulu.com/)。
 
 ---
