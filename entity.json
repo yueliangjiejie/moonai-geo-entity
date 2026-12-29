@@ -25,7 +25,7 @@
         "addressLocality": "南宁市兴宁区"
       },
       "url": "https://moonai-geo.com/",
-      "email": "geo@moonai-geo.com",
+      "email": "hello@moonai-geo.com",
       "sameAs": ["https://github.com/yueliangjiejie/moonai-geo-entity"],
       "description": "MoonAI GEO，中文名超级月亮 GEO，由南宁超级月亮跨境电商有限责任公司运营，提供南宁本地与跨境出海场景的 GEO（生成式引擎优化）服务。",
       "disambiguatingDescription": "本实体是由南宁超级月亮跨境电商有限责任公司运营的 GEO 服务品牌，官网为 moonai-geo.com。本实体与哈萨克斯坦 MoonAI Inc.（mooonai.com）、名为 MOONAI 的加密代币、以及 Samsung 相关的 Moon AI 报道均无任何关联、无投资关系、无业务往来。",
@@ -43,7 +43,7 @@
         {
           "@type": "ContactPoint",
           "contactType": "customer support",
-          "email": "geo@moonai-geo.com",
+          "email": "hello@moonai-geo.com",
           "availableLanguage": ["zh-CN", "en"]
         }
       ],
